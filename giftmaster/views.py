@@ -1,3 +1,4 @@
+from django.shortcuts import render
 from django.http import HttpResponse
 from django.db import connection
 from django.conf import settings
@@ -5,7 +6,8 @@ import os
 
 
 def home(request):
-    return HttpResponse('<h1>GiftMaster Live</h1><p>Die Web-App ist erfolgreich deployed!</p>')
+    """Startseite der GiftMaster-App"""
+    return render(request, 'index.html')
 
 
 def status_check(request):
