@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GiftMaster</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="static/css/style.css">
+    <style>
+        .app-titel {
+            font-size: 20pt;
+            font-weight: 600;
+            color: blue;
+        }
+
+        .background-footer {
+            background: #2f3a4a;
+        }
+       
+        .custom-navbar {
+            background-color: #ACBAC4 !important;
+        }
+
+        body {
+            background-color: #E1D9BC;
+        }
+
+    </style>
+</head>
+
+<body>
+        <header>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary custom-navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand app-titel" href="#">GiftMaster</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav d-flex mx-auto justify-content-center text-center">
+                            <li class="nav-item"><a class="nav-link" href="#">Startseite</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Anlässe</a></li>
+                            <li class="nav-item"><a class="nav-link active" href="#">Geschenkideen erstellen</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <button type="button" class="btn btn-info">Login</button>
+                        <button type="button" class="btn btn-dark">Registrieren</button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-8 col-xl-6">
+                    <h1 class="mt-2">Geschenkidee hinzufügen</h1>
+                    <p class="mb-4">Füge Geschenke für einen besonderen Anlass hinzu</p>
+
+                    <form action="" class="border border-dark-subtle rounded-4 p-4 mb-5 bg-light">
+                        <h4>Daten der zu beschenkenden Person</h4>
+                        <hr>
+                        <div class="row g-3">
+                            <div class="col-12 col-md-6">
+                                <label for="InputFirstName" class="form-label">Vorname</label>
+                                <input type="text" class="form-control" id="InputFirstName">
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <label for="InputLastName" class="form-label">Nachname</label>
+                                <input type="text" class="form-control" id="InputLastName">
+                            </div>
+
+                        <h4 class="mt-5">Daten zum Geschenk</h4>
+                        <hr>
+
+                        <div class="row g-3">
+                            <div class="col-12 col-md-6">
+                                <label for="InputGeschenk" class="form-label">Geschenkidee</label>
+                                <input type="text" class="form-control" id="InputGeschenk">
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <label for="SelectAnlass" class="form-label">Anlass wählen</label>
+                                <select class="form-select" id="SelectAnlass">
+                                <option selected>Weihnachten</option>
+                                <option value="Geburtstag">Geburtstag</option>
+                                <option value="Ostern">Ostern</option>
+                                <option value="Muttertag">Muttertag</option>
+                                <option value="Vatertag">Vatertag</option>
+                                <option value="Valentinstag">Valentinstag</option>
+                                <option value="Nikolaus">Nikolaus</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <label for="date" class="form-label">Anlassdatum</label>
+                                <input type="date" class="form-control" id="date">
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <label for="SelectStatus" class="form-label">Status</label>
+                                <select class="form-select" id="SelectAnlass">
+                                <option selected>geplant</option>
+                                <option value="besorgt">besorgt</option>
+                                <option value="erledigt">erledigt</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="Notizen" class="form-label">Beschreibung / Notizen</label>
+                                <textarea class="form-control" id="Notizen" rows="4"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="d-grid gap-2 d-sm-flex justify-content-sm-start mt-4">
+                            <button type="submit" class="btn btn-success">Hinzufügen</button>
+                            <button type="reset" class="btn btn-danger">Formular löschen</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </main>
+
+        <footer class="container-fluid background-footer p-4">
+            <div class="row g-4 justify-content-center">
+                <div class="col-12 col-md-6 d-flex justify-content-center">
+                <div class="text-start" style="max-width: 320px; width: 100%;">
+                    <h5 class="text-light"><b>GiftMaster</b></h5>
+                    <ul class="list-unstyled mb-0">
+                    <li><a href="#" class="text-decoration-none text-light">Kontakt</a></li>
+                    <li><a href="#" class="text-decoration-none text-light">Datenschutz</a></li>
+                    </ul>
+                </div>
+                </div>
+
+                <div class="col-12 col-md-6 d-flex justify-content-center">
+                <div class="text-start" style="max-width: 320px; width: 100%;">
+                    <h5 class="text-light"><b>Geschenkideen</b></h5>
+                    <ul class="list-unstyled">
+                    <li><a href="#" class="text-decoration-none text-light">🎁 Geschenkideen</a></li>
+                    </ul>
+
+                    <h5 class="text-light"><b>Social Media</b></h5>
+                    <ul class="list-unstyled">
+                    <li><a href="https://www.facebook.com" class="text-decoration-none text-light">Facebook</a></li>
+                    <li><a href="https://www.youtube.com" class="text-decoration-none text-light">YouTube</a></li>
+                    <li><a href="https://www.instagram.com" class="text-decoration-none text-light">Instagram</a></li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+        </footer>
+
+
+
+   
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,29 +1,129 @@
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GiftMaster</title>
-    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="static/css/style.css">
+    <style>
+        .app-titel {
+            font-size: 20pt;
+            font-weight: 600;
+            color: blue;
+        }
+
+        .background-footer {
+            background: #2f3a4a;
+        }
+       
+        .custom-navbar {
+            background-color: #ACBAC4 !important;
+        }
+
+        body {
+            background-color: #E1D9BC;
+        }
+
+        .custom-card {
+            border-radius: 20px;
+            padding: 20px;
+        }
+
+        .emoji {
+            font-size: 50px;
+        }
+
+        .datum {
+            background-color: blue;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 8px 18px;
+        }
+
+        .blocksatz {
+            text-align: justify;
+        }
+
+
+    </style>
 </head>
+
 <body>
-    <div class="container">
         <header>
-            <h1>GiftMaster</h1>
-            <nav>
-                <a href="/">Home</a>
-                <a href="/status/">Status</a>
-                <a href="/admin/">Admin</a>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary custom-navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand app-titel" href="#">GiftMaster</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav d-flex mx-auto justify-content-center text-center">
+                            <li class="nav-item"><a class="nav-link active" href="#">Startseite</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Anlässe</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Geschenkidee erstellen</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <button type="button" class="btn btn-info">Login</button>
+                        <button type="button" class="btn btn-dark">Registrieren</button>
+                    </div>
+                </div>
             </nav>
         </header>
 
-        <main>
-            <h2>Willkommen bei GiftMaster</h2>
-            <div class="buttons">
-                <a href="/admin/" class="btn">Zum Admin</a>
-                <a href="/status/" class="btn">DB Status prüfen</a>
+        <main class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-9 col-lg-7 text-center">
+                    <h3 class="mb-2 fw-bold">Willkommen bei GiftMaster</h3>
+                    <h5 class="text-muted mb-3">Die Kunst, Freude zu schenken</h5>
+                    <p class="mb-4">
+                        Schaffe jetzt glückliche und unvergessliche Momente mit Geschenken für Freunde und Familie.
+                        Registriere dich bei uns oder logge dich ein, um nie mehr wichtige Anlässe zu verpassen.
+                    </p>
+
+                    <a href="/persons"
+                        class="btn btn-primary rounded-pill px-4 py-2 w-100 w-sm-auto">
+                        Jetzt Geschenkliste erstellen
+                    </a>
+
+                      
+                </div>
             </div>
         </main>
-    </div>
+
+        <footer class="container-fluid background-footer p-4">
+            <div class="row g-4 justify-content-center">
+                <div class="col-12 col-md-6 d-flex justify-content-center">
+                <div class="text-start" style="max-width: 320px; width: 100%;">
+                    <h5 class="text-light"><b>GiftMaster</b></h5>
+                    <ul class="list-unstyled mb-0">
+                    <li><a href="#" class="text-decoration-none text-light">Kontakt</a></li>
+                    <li><a href="#" class="text-decoration-none text-light">Datenschutz</a></li>
+                    </ul>
+                </div>
+                </div>
+
+                <div class="col-12 col-md-6 d-flex justify-content-center">
+                <div class="text-start" style="max-width: 320px; width: 100%;">
+                    <h5 class="text-light"><b>Geschenkideen</b></h5>
+                    <ul class="list-unstyled">
+                    <li><a href="#" class="text-decoration-none text-light">🎁 Geschenkideen</a></li>
+                    </ul>
+
+                    <h5 class="text-light"><b>Social Media</b></h5>
+                    <ul class="list-unstyled">
+                    <li><a href="https://www.facebook.com" class="text-decoration-none text-light">Facebook</a></li>
+                    <li><a href="https://www.youtube.com" class="text-decoration-none text-light">YouTube</a></li>
+                    <li><a href="https://www.instagram.com" class="text-decoration-none text-light">Instagram</a></li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+        </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
